@@ -22,7 +22,7 @@ Passionate about building scalable systems, cloud-native applications, and decen
 
 ## 🚀 About Me
 
-I'm a Lead Software Engineer at **Chapter247 Infotech** with **6+ years of professional software development experience**, specializing in Backend Engineering, MERN Stack, Cloud Architecture, and Blockchain & Web3 development.
+I'm a Lead Software Engineer at **Chapter247 Infotech** with **6+ years of professional software development experience**, specializing in MERN Stack, Cloud Architecture, and Blockchain & Web3 development.
 
 - 🔭 Currently leading the technical development of **BetSignal**.
 - 💻 Building scalable backend applications using Node.js, TypeScript, NestJS, and Express.js.
